@@ -1,2 +1,40 @@
 @import "normalize-scss/fork-version/normalize";
 @import "./variables.scss";
+
+*,
+*:before,
+*:after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+input,
+button,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a,
+a:visited,
+a:hover {
+  text-decoration: none;
+}
+
+ul li {
+  list-style: none;
+}
+
+// -------------------------------------------
+
+body {
+  font-family: "Segoe UI", sans-serif;
+}

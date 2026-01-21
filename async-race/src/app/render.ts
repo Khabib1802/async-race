@@ -2,12 +2,15 @@ import { getPage } from './router';
 import { subscribe } from './store';
 
 import type { AppState } from '../types/types';
+import { getHeader } from '../components/header/header';
 
-const main = document.createElement('main');
-document.body.append(main);
+// const main = document.createElement('main');
+// document.body.append(main);
 
-const render = (state: AppState): void => main.replaceChildren(getPage(state));
+const renderPage = (state: AppState): void => {
+  document.body.replaceChildren(getHeader(), getPage(state));
+};
 
-subscribe(render);
+subscribe(renderPage);
 
-export { render };
+export { renderPage };

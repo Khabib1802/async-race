@@ -1,5 +1,5 @@
 import { getHeader } from '../components/header/header';
-import { render } from './render';
+import { renderPage } from './render';
 import { initRouter } from './router';
 import { appState } from './state';
 
@@ -8,7 +8,7 @@ const initApp = () => {
 
   initRouter();
 
-  render(appState);
+  renderPage(appState);
 };
 
 export { initApp };

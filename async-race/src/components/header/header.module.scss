@@ -1,0 +1,19 @@
+.header {
+  background: #1a1a2e;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  padding-block: 30px;
+
+  &__row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 800;
+  background: linear-gradient(90deg, #00dbde 0%, #fc00ff 100%);
+  background-clip: text;
+  color: transparent;
+}
