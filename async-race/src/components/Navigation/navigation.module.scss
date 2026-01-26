@@ -1,0 +1,30 @@
+@import "../../styles/variables.scss";
+
+.nav {
+  font-size: 1.25rem;
+
+  &__list {
+    display: flex;
+    column-gap: $gap;
+    margin: 0;
+    padding: 0;
+  }
+
+  &__link {
+    padding: $btn-padding;
+    color: $c-light;
+    border-radius: $btn-bd-radius;
+    background: $c-bg-btn;
+    border: 2px solid $c-btn-bd;
+    transition: $transition;
+
+    &:hover {
+      background-color: $c-bg-bt-hover;
+    }
+
+    &.active,
+    &:active {
+      background: $c-bg-btn-gradient;
+    }
+  }
+}
