@@ -1,0 +1,79 @@
+@import "../../styles/variables.scss";
+
+.garage {
+  &__header,
+  &__edit-panel,
+  &__controls {
+    padding-block: 5px;
+  }
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1rem;
+  }
+
+  &__info {
+    display: flex;
+    align-items: center;
+    gap: $gap;
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  &__title,
+  &__info {
+    margin: 0;
+  }
+
+  &__edit-panel {
+    display: flex;
+    flex-direction: column;
+    row-gap: 5px;
+  }
+
+  &__controls {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__drive-panel {
+    display: flex;
+    gap: $gap;
+  }
+
+  &__race-container {
+    position: relative;
+    margin-top: 20px;
+    box-shadow: $box-shadow;
+    background-color: $c-bg-track;
+    background-image:
+      radial-gradient(circle at 1px 1px, #333 1px, transparent 0),
+      radial-gradient(circle at 2px 2px, #444 1px, transparent 0);
+    background-size: 4px 4px;
+
+    &::after {
+      content: "";
+      --finish-line-width: 20px;
+      position: absolute;
+      top: 0;
+      right: calc(50% - $container / 2 + var(--finish-line-width) + $car-width);
+      box-sizing: content-box;
+      height: 100%;
+      border-inline: 2px solid $c-dark;
+      width: var(--finish-line-width);
+      background-image:
+        repeating-conic-gradient($c-dark 0% 25%, $c-light 0% 50%),
+        repeating-conic-gradient($c-light 0% 25%, $c-dark 0% 50%);
+      background-size: 10px 10px;
+      background-position:
+        0 0,
+        10px 10px;
+
+      @media (max-width: $container) {
+        right: (20px + $car-width);
+      }
+    }
+  }
+}
