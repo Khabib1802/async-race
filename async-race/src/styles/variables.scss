@@ -1,3 +1,32 @@
 $container: 1600px;
+$container-padding: 20px;
 
-$c-light: #fffff0;
+$car-width: 100px;
+$car-height: $car-width * 0.35;
+
+$c-light: #f2f3f4;
+$c-dark: #0f0f0f;
+$c-bg-gradient: linear-gradient(135deg, #2c3e50, #34495e);
+$c-logo-gradient: linear-gradient(90deg, #00dbde 0%, #fc00ff 100%);
+$c-bg-header: #3e5060;
+$c-bg-btn-gradient: linear-gradient(135deg, #00dbde4d, #fc00ff4d);
+$c-bg-btn: #1f3b4d;
+$c-btn-bd: #ffffff33;
+$c-bg-bt-hover: darken(#1f3b4d, 5%);
+$c-btn-start-bd: #00c8534d;
+$c-btn-stop-bd: #f443364d;
+$c-bg-btn-start-hover: #00c85333;
+$c-bg-btn-stop-hover: #f4433633;
+$c-bg-track: #333;
+
+$box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+
+$btn-padding: 4px 10px;
+$btn-bd-radius: 5px;
+
+$input-padding: $btn-padding;
+$input-bd-radius: $btn-bd-radius;
+
+$gap: 20px;
+
+$transition: all 0.3s;
