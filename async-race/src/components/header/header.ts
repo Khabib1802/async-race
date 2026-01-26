@@ -1,13 +1,14 @@
 import styles from './header.module.scss';
 import { PATHS } from '../../constants/constants';
 import { createElement, createElementOptions } from '../../utils/create-element';
-import { getNav } from '../nav/nav';
-import { getContainer } from '../container/container';
+import { getNav } from '../Navigation/navigation';
+import { getContainer } from '../Container/container';
 import { navigateTo } from '../../app/router';
 import { VIEW } from '../../types/enums';
 
 const getLogo = (): HTMLAnchorElement => {
   const href = PATHS.GARAGE;
+
   return createElement(
     createElementOptions({
       tag: 'a',
@@ -24,29 +25,22 @@ const getLogo = (): HTMLAnchorElement => {
   );
 };
 
-const getHeaderRow = (): HTMLDivElement => {
-  const logo = getLogo();
-  const nav = getNav();
-
-  return createElement(
+const getHeaderRow = (): HTMLDivElement =>
+  createElement(
     createElementOptions({
       tag: 'div',
       classes: [styles.header__row],
-      children: [nav, logo],
+      children: [getNav(), getLogo()],
     })
   );
-};
 
-const getHeader = (): HTMLElement => {
-  const container = getContainer(getHeaderRow());
-
-  return createElement(
+const getHeader = (): HTMLElement =>
+  createElement(
     createElementOptions({
       tag: 'header',
       classes: [styles.header],
-      children: [container],
+      children: [getContainer(getHeaderRow())],
     })
   );
-};
 
 export { getHeader };
