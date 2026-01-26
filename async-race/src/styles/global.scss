@@ -36,5 +36,9 @@ ul li {
 // -------------------------------------------
 
 body {
+  display: flex;
+  flex-direction: column;
   font-family: "Segoe UI", sans-serif;
+  color: $c-light;
+  background: $c-bg-gradient;
 }
