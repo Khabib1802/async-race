@@ -1,0 +1,17 @@
+@import "../../styles/variables.scss";
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  color: #000;
+}
+
+.pagination__button {
+  min-width: auto;
+}
+
+.pagination__page-info {
+  text-align: center;
+}
