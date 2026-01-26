@@ -1,14 +1,15 @@
-import { getHeader } from '../components/header/header';
+import '../api/winners/winners-api';
+import { getHeader } from '../components/Header/header';
 import { renderPage } from './render';
 import { initRouter } from './router';
-import { appState } from './state';
+import { getState } from './store';
 
 const initApp = () => {
   document.body.prepend(getHeader());
 
-  initRouter();
+  void initRouter();
 
-  renderPage(appState);
+  renderPage(getState());
 };
 
 export { initApp };
