@@ -14,4 +14,16 @@ const MAX_COLOR_VALUE = Number.parseInt('ffffff', 16);
 
 const GENERATED_CARS_COUNT = 100;
 
-export { PATHS, BASE_URL, PAGE_CARS_LIMIT, PAGE_WINNERS_LIMIT, MAX_COLOR_VALUE, GENERATED_CARS_COUNT };
+const CAR_BRANDS = ['Tesla', 'Mercedes', 'BMW', 'Audi', 'Toyota', 'Honda', 'Ford', 'Chevrolet', 'Nissan', 'Kia'];
+const CAR_MODELS = ['Model S', 'GLC', 'X5', 'A4', 'Camry', 'Civic', 'F-150', 'Corvette', 'Sentra', 'Sportage'];
+
+export {
+  PATHS,
+  BASE_URL,
+  PAGE_CARS_LIMIT,
+  PAGE_WINNERS_LIMIT,
+  MAX_COLOR_VALUE,
+  GENERATED_CARS_COUNT,
+  CAR_BRANDS,
+  CAR_MODELS,
+};
