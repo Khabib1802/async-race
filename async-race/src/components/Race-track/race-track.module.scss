@@ -1,0 +1,69 @@
+@import "../../styles/variables.scss";
+
+.race-track {
+  padding: 10px;
+  border-bottom: 2px dashed $c-light;
+
+  &:first-child {
+    border-top: 2px dashed $c-light;
+  }
+
+  &__row {
+    position: relative;
+    display: flex;
+    column-gap: $gap;
+  }
+
+  &__controls {
+    display: flex;
+    column-gap: $gap;
+  }
+
+  &__edit-panel,
+  &__drive-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  &__race-area {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  &__name {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 500;
+    color: $c-light;
+  }
+
+  &__icon {
+    width: $car-width;
+    height: $car-height;
+
+    & svg {
+      width: 100%;
+      height: 100%;
+      fill: currentColor;
+    }
+  }
+
+  &__button {
+    &.start {
+      border-color: $c-btn-start-bd;
+      &:hover {
+        background: $c-bg-btn-start-hover;
+      }
+    }
+
+    &.stop {
+      border-color: $c-btn-stop-bd;
+      &:hover {
+        background: $c-bg-btn-stop-hover;
+      }
+    }
+  }
+}
