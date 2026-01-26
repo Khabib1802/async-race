@@ -1,0 +1,30 @@
+@import "../../styles/variables.scss";
+
+.edit-car {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #000;
+
+  &__input {
+    min-width: 200px;
+    padding: $input-padding;
+    border-radius: $input-bd-radius;
+    font-size: 14px;
+  }
+
+  &__color-picker {
+    width: 50px;
+    padding: 0;
+    border-radius: $input-bd-radius;
+    cursor: pointer;
+
+    &::-webkit-color-swatch-wrapper {
+      padding: 0;
+    }
+
+    &::-webkit-color-swatch {
+      border: none;
+    }
+  }
+}
