@@ -3,7 +3,6 @@ import type { ButtonOptions, Car } from '../../types/types';
 import { createElement, createElementOptions } from '../../utils/create-element';
 import { getButton } from '../Button/button';
 import { getContainer } from '../Container/container';
-import { deleteCarHandler, selectCarHandler } from '../../controllers/garage-controller';
 
 type ButtonOptionsKeys = 'start' | 'stop';
 
@@ -20,17 +19,17 @@ const buttonOptions: Record<ButtonOptionsKeys, ButtonOptions> = {
   },
 };
 
-const getEditPanel = (id: number) => {
-  const selectOptions: ButtonOptions = {
-    text: 'Select',
-    classes: [styles['race-track__button'], styles.select],
-    callback: () => void selectCarHandler(id),
-  };
-
+const getEditPanel = (handleDeleteCar: () => void, handleSelectCar: () => void) => {
   const deleteOptions: ButtonOptions = {
     text: 'Delete',
     classes: [styles['race-track__button'], styles.delete],
-    callback: () => void deleteCarHandler(id),
+    callback: handleDeleteCar,
+  };
+
+  const selectOptions: ButtonOptions = {
+    text: 'Select',
+    classes: [styles['race-track__button'], styles.select],
+    callback: handleSelectCar,
   };
 
   const selectButton = getButton(selectOptions);
@@ -83,12 +82,12 @@ const getCarSVG = (color: string) => {
   return svgElement;
 };
 
-const getControls = (id: number) =>
+const getControls = (handleDeleteCar: () => void, handleSelectCar: () => void) =>
   createElement(
     createElementOptions({
       tag: 'div',
       classes: [styles['race-track__controls']],
-      children: [getEditPanel(id), getDrivePanel()],
+      children: [getEditPanel(handleDeleteCar, handleSelectCar), getDrivePanel()],
     })
   );
 
@@ -118,21 +117,21 @@ const getRaceArea = (car: Car) => {
   );
 };
 
-const getRaceTrackRow = (car: Car) =>
+const getRaceTrackRow = (car: Car, handleSelectCar: () => void, handleDeleteCar: () => void) =>
   createElement(
     createElementOptions({
       tag: 'div',
       classes: [styles['race-track__row']],
-      children: [getControls(car.id), getRaceArea(car)],
+      children: [getControls(handleDeleteCar, handleSelectCar), getRaceArea(car)],
     })
   );
 
-const getRaceTrack = (car: Car) =>
+const getRaceTrack = (car: Car, handleSelectCar: () => void, handleDeleteCar: () => void) =>
   createElement(
     createElementOptions({
       tag: 'div',
       classes: [styles['race-track']],
-      children: [getContainer(getRaceTrackRow(car))],
+      children: [getContainer(getRaceTrackRow(car, handleDeleteCar, handleSelectCar))],
     })
   );
 

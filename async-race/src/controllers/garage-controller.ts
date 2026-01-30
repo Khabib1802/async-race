@@ -21,12 +21,12 @@ const createCarHandler = async (carParameters: CarParameters) => {
   await loadCars();
 };
 
-const deleteCarHandler = async (id: number) => {
+const handleDeleteCar = async (id: number) => {
   await deleteCar(id);
   await loadCars();
 };
 
-const selectCarHandler = async (id: number) => {
+const handleSelectCar = async (id: number) => {
   await getCar(id);
 };
 
@@ -57,8 +57,8 @@ const generateRandomCars = async (count: number = GENERATED_CARS_COUNT) => {
 export {
   loadCars,
   createCarHandler,
-  deleteCarHandler,
-  selectCarHandler,
+  handleDeleteCar,
+  handleSelectCar,
   nextButtonHandler,
   backButtonHandler,
   generateRandomCars,

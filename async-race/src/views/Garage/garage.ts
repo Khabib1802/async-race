@@ -12,6 +12,8 @@ import {
   nextButtonHandler,
   backButtonHandler,
   generateRandomCars,
+  handleDeleteCar,
+  handleSelectCar,
 } from '../../controllers/garage-controller';
 
 const getGarageInfo = (state: AppState) => {
@@ -117,7 +119,13 @@ const getGarageControls = () => {
 const getGarageRaceContainer = () => {
   const cars = getState().pageCars;
 
-  const raceTracks = cars.map((car) => getRaceTrack(car));
+  const raceTracks = cars.map((car) =>
+    getRaceTrack(
+      car,
+      () => void handleDeleteCar(car.id),
+      () => void handleSelectCar(car.id)
+    )
+  );
 
   return createElement(
     createElementOptions({
