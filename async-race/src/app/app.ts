@@ -1,14 +1,11 @@
-import { getHeader } from '../components/Header/header';
-import { renderPage } from './render';
+import { renderBody } from './render';
 import { initRouter } from './router';
 import { subscribe } from '../state/store';
 import { loadCars } from '../controllers/garage-controller';
 import { loadWinners } from '../controllers/winners-controller';
 
 const initApp = async () => {
-  document.body.prepend(getHeader());
-
-  subscribe(renderPage);
+  subscribe(renderBody);
   initRouter();
 
   await loadWinners();

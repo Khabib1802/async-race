@@ -25,21 +25,21 @@ const getLogo = (): HTMLAnchorElement => {
   );
 };
 
-const getHeaderRow = (): HTMLDivElement =>
+const getHeaderRow = (currentView: VIEW): HTMLDivElement =>
   createElement(
     createElementOptions({
       tag: 'div',
       classes: [styles.header__row],
-      children: [getNav(), getLogo()],
+      children: [getNav(currentView), getLogo()],
     })
   );
 
-const getHeader = (): HTMLElement =>
+const getHeader = (currentView: VIEW): HTMLElement =>
   createElement(
     createElementOptions({
       tag: 'header',
       classes: [styles.header],
-      children: [getContainer(getHeaderRow())],
+      children: [getContainer(getHeaderRow(currentView))],
     })
   );
 

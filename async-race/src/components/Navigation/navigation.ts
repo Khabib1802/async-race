@@ -3,12 +3,11 @@ import { createElement, createElementOptions } from '../../utils/create-element'
 import { PATHS } from '../../constants/constants';
 import { navigateTo } from '../../app/router';
 import { VIEW } from '../../types/enums';
-import { getState } from '../../state/store';
 
-const getNavLinkItem = (text: string, navigateToView: VIEW, href: string): HTMLLIElement => {
+const getNavLinkItem = (text: string, currentView: VIEW, navigateToView: VIEW, href: string): HTMLLIElement => {
   let linkClasses = [styles.nav__link];
 
-  linkClasses = getState().view === navigateToView ? [...linkClasses, styles.active] : linkClasses;
+  linkClasses = currentView === navigateToView ? [...linkClasses, styles.active] : linkClasses;
 
   const linkOptions = createElementOptions({
     tag: 'a',
@@ -33,9 +32,9 @@ const getNavLinkItem = (text: string, navigateToView: VIEW, href: string): HTMLL
   );
 };
 
-const getNav = (): HTMLElement => {
-  const garageLinkItem = getNavLinkItem('Garage', VIEW.GARAGE, PATHS.GARAGE);
-  const winnersLinkItem = getNavLinkItem('Winners', VIEW.WINNERS, PATHS.WINNERS);
+const getNav = (currentView: VIEW): HTMLElement => {
+  const garageLinkItem = getNavLinkItem('Garage', currentView, VIEW.GARAGE, PATHS.GARAGE);
+  const winnersLinkItem = getNavLinkItem('Winners', currentView, VIEW.WINNERS, PATHS.WINNERS);
 
   const navList = createElement(
     createElementOptions({
