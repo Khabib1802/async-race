@@ -5,12 +5,11 @@ import { ACTION_TYPE } from '../types/enums';
 import type { CarParameters } from '../types/types';
 import { generateCarColor, generateCarName } from '../utils/car-generator';
 
-const getPageCars = async () => {
-  return await getCars([
+const getPageCars = async () =>
+  await getCars([
     { key: '_page', value: getState().garagePage },
     { key: '_limit', value: PAGE_CARS_LIMIT },
   ]);
-};
 
 const loadCars = async () => {
   const { cars, totalCount } = await getPageCars();

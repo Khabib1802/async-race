@@ -1,17 +1,18 @@
-import '../api/winners/winners-api';
 import { getHeader } from '../components/header/header';
 import { renderPage } from './render';
 import { initRouter } from './router';
-import { getState, subscribe } from '../state/store';
+import { subscribe } from '../state/store';
+import { loadCars } from '../controllers/garage-controller';
+import { loadWinners } from '../controllers/winners-controller';
 
-const initApp = () => {
+const initApp = async () => {
   document.body.prepend(getHeader());
 
   subscribe(renderPage);
-
   initRouter();
 
-  renderPage(getState());
+  await loadWinners();
+  await loadCars();
 };
 
 export { initApp };

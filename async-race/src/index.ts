@@ -3,4 +3,4 @@ import { initApp } from './app/app';
 
 import './api/garage/garage-api';
 
-initApp();
+await initApp();
