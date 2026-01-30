@@ -7,6 +7,11 @@ const PATHS = {
   WINNERS: `/${VIEW.WINNERS}`,
 };
 
+const QUERY_KEYS = {
+  PAGE: '_page',
+  LIMIT: '_limit',
+};
+
 const PAGE_CARS_LIMIT = 7;
 const PAGE_WINNERS_LIMIT = 10;
 
@@ -26,4 +31,5 @@ export {
   GENERATED_CARS_COUNT,
   CAR_BRANDS,
   CAR_MODELS,
+  QUERY_KEYS,
 };

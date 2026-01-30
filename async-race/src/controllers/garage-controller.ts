@@ -1,14 +1,14 @@
 import { getCars, createCar, deleteCar, getCar } from '../api/garage/garage-api';
 import { dispatch, getState } from '../state/store';
-import { GENERATED_CARS_COUNT, PAGE_CARS_LIMIT } from '../constants/constants';
+import { GENERATED_CARS_COUNT, PAGE_CARS_LIMIT, QUERY_KEYS } from '../constants/constants';
 import { ACTION_TYPE } from '../types/enums';
 import type { CarParameters } from '../types/types';
 import { generateCarColor, generateCarName } from '../utils/car-generator';
 
-const getPageCars = async () =>
-  await getCars([
-    { key: '_page', value: getState().garagePage },
-    { key: '_limit', value: PAGE_CARS_LIMIT },
+const getPageCars = () =>
+  getCars([
+    { key: QUERY_KEYS.PAGE, value: getState().garagePage },
+    { key: QUERY_KEYS.LIMIT, value: PAGE_CARS_LIMIT },
   ]);
 
 const loadCars = async () => {
@@ -41,14 +41,14 @@ const backButtonHandler = async () => {
 };
 
 const generateRandomCars = async (count: number = GENERATED_CARS_COUNT) => {
-  const promises = [];
-  for (let index = 0; index < count; index++) {
+  const promises = Array.from({ length: count }, () => {
     const carParameters: CarParameters = {
       name: generateCarName(),
       color: generateCarColor(),
     };
-    promises.push(createCar(carParameters));
-  }
+
+    return createCar(carParameters);
+  });
 
   await Promise.all(promises);
   await loadCars();

@@ -1,4 +1,4 @@
-import { getHeader } from '../components/header/header';
+import { getHeader } from '../components/Header/header';
 import { renderPage } from './render';
 import { initRouter } from './router';
 import { subscribe } from '../state/store';
