@@ -1,5 +1,5 @@
 import styles from './garage.module.scss';
-import { getState } from '../../app/store';
+import { getState } from '../../state/store';
 import { getRaceTrack } from '../../components/Race-track/race-track';
 import type { AppState, EditCarOptions } from '../../types/types';
 import { createElement, createElementOptions } from '../../utils/create-element';

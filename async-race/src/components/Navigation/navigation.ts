@@ -3,7 +3,7 @@ import { createElement, createElementOptions } from '../../utils/create-element'
 import { PATHS } from '../../constants/constants';
 import { navigateTo } from '../../app/router';
 import { VIEW } from '../../types/enums';
-import { getState } from '../../app/store';
+import { getState } from '../../state/store';
 
 const getNavLinkItem = (text: string, navigateToView: VIEW, href: string): HTMLLIElement => {
   let linkClasses = [styles.nav__link];

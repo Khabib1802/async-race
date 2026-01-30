@@ -1,6 +1,6 @@
 import { getGarageView } from '../views/Garage/garage';
 import { getWinnersView } from '../views/Winners/winners';
-import { dispatch } from './store';
+import { dispatch } from '../state/store';
 
 import { PATHS } from '../constants/constants';
 import { ACTION_TYPE, VIEW } from '../types/enums';

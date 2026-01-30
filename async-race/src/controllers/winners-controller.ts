@@ -1,5 +1,5 @@
 import { getWinners } from '../api/winners/winners-api';
-import { dispatch, getState } from '../app/store';
+import { dispatch, getState } from '../state/store';
 import { PAGE_WINNERS_LIMIT } from '../constants/constants';
 import { ACTION_TYPE } from '../types/enums';
 

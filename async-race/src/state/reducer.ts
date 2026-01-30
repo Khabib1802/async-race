@@ -1,15 +1,6 @@
-import { appState } from './state';
-
-import type { AppState, Action } from '../types/types';
+import type { Action, AppState } from '../types/types';
 import { ACTION_TYPE } from '../types/enums';
 import { PAGE_CARS_LIMIT } from '../constants/constants';
-
-type Listener = (state: AppState) => void;
-
-let currentState = appState;
-const listeners: Listener[] = [];
-
-const getState = (): AppState => currentState;
 
 const reducer = (currentState: AppState, action: Action): AppState => {
   let newState: AppState;
@@ -51,16 +42,4 @@ const reducer = (currentState: AppState, action: Action): AppState => {
   return newState;
 };
 
-const dispatch = (action: Action): void => {
-  currentState = reducer(currentState, action);
-
-  for (const listener of listeners) {
-    listener(currentState);
-  }
-};
-
-const subscribe = (listener: Listener): void => {
-  listeners.push(listener);
-};
-
-export { getState, dispatch, subscribe };
+export { reducer };
