@@ -2,7 +2,7 @@ import { getCars, createCar, deleteCar, getCar } from '../api/garage/garage-api'
 import { dispatch, getState } from '../state/store';
 import { GENERATED_CARS_COUNT, PAGE_CARS_LIMIT, QUERY_KEYS } from '../constants/constants';
 import { ACTION_TYPE } from '../types/enums';
-import type { CarParameters } from '../types/types';
+import type { CarParameters } from '../types/api';
 import { generateCarColor, generateCarName } from '../utils/car-generator';
 
 const getPageCars = () =>

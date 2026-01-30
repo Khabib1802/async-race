@@ -1,5 +1,5 @@
-import type { Car, CarParameters, PageCars, QueryParameter } from '../../types/types';
 import { BASE_URL, PATHS } from '../../constants/constants';
+import type { Car, CarParameters, PageCars, QueryParameter } from '../../types/api';
 
 const getQueryParametersString = (queryParameters: QueryParameter[] = []) =>
   queryParameters.length > 0 ? `?${queryParameters.map(({ key, value }) => `${key}=${value}`).join('&')}` : '';

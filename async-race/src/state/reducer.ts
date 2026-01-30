@@ -1,4 +1,4 @@
-import type { Action, AppState } from '../types/types';
+import type { Action, AppState } from '../types/state';
 import { ACTION_TYPE } from '../types/enums';
 import { PAGE_CARS_LIMIT } from '../constants/constants';
 

@@ -1,8 +1,9 @@
 import styles from './race-track.module.scss';
-import type { ButtonOptions, Car } from '../../types/types';
 import { createElement, createElementOptions } from '../../utils/create-element';
 import { getButton } from '../Button/button';
 import { getContainer } from '../Container/container';
+import type { ButtonOptions } from '../../types/ui';
+import type { Car } from '../../types/api';
 
 type ButtonOptionsKeys = 'start' | 'stop';
 

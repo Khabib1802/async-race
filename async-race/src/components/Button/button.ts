@@ -1,6 +1,6 @@
 import styles from './button.module.scss';
 import { createElement, createElementOptions } from '../../utils/create-element';
-import type { ButtonOptions } from '../../types/types';
+import type { ButtonOptions } from '../../types/ui';
 
 const getButton = (buttonOptions: ButtonOptions) => {
   const classes = buttonOptions.classes ?? [];

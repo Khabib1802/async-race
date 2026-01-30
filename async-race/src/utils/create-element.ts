@@ -1,4 +1,4 @@
-import type { ElementOptions } from '../types/types';
+import type { ElementOptions } from '../types/ui';
 
 const createElement = <T extends keyof HTMLElementTagNameMap>(
   elementOptions: ElementOptions<T>

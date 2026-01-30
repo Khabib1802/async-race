@@ -1,4 +1,4 @@
-import type { Winner, WinnerParameters, PageWinners, QueryParameter } from '../../types/types';
+import type { Winner, WinnerParameters, PageWinners, QueryParameter } from '../../types/api';
 import { BASE_URL, PATHS } from '../../constants/constants';
 
 const getQueryParametersString = (queryParameters: QueryParameter[] = []) =>

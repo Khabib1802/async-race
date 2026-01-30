@@ -1,4 +1,4 @@
-import type { AppState } from '../types/types';
+import type { AppState } from '../types/state';
 import { VIEW } from '../types/enums';
 
 const appState: AppState = {

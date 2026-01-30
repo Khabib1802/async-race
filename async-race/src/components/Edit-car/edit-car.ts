@@ -1,7 +1,7 @@
 import styles from './edit-car.module.scss';
 import { createElement, createElementOptions } from '../../utils/create-element';
 import { getButton } from '../Button/button';
-import type { EditCarOptions } from '../../types/types';
+import type { EditCarOptions } from '../../types/ui';
 
 const getEditCar = (editCarOptions: EditCarOptions) => {
   const input = createElement(

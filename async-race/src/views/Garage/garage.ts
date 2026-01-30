@@ -1,7 +1,6 @@
 import styles from './garage.module.scss';
 import { getState } from '../../state/store';
 import { getRaceTrack } from '../../components/Race-track/race-track';
-import type { AppState, EditCarOptions } from '../../types/types';
 import { createElement, createElementOptions } from '../../utils/create-element';
 import { getEditCar } from '../../components/Edit-car/edit-car';
 import { getPagination } from '../../components/Pagination/pagination';
@@ -15,6 +14,8 @@ import {
   handleDeleteCar,
   handleSelectCar,
 } from '../../controllers/garage-controller';
+import type { AppState } from '../../types/state';
+import type { EditCarOptions } from '../../types/ui';
 
 const getGarageInfo = (state: AppState) => {
   const garageTotal = createElement(

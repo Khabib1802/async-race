@@ -1,5 +1,5 @@
 import { getPage } from './router';
-import type { AppState } from '../types/types';
+import type { AppState } from '../types/state';
 import { getHeader } from '../components/Header/header';
 
 const renderBody = (state: AppState): void => {

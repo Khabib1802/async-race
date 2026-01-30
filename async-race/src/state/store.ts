@@ -1,6 +1,6 @@
 import { appState } from './state';
 import { reducer } from './reducer';
-import type { AppState, Action } from '../types/types';
+import type { AppState, Action } from '../types/state';
 
 type Listener = (state: AppState) => void;
 

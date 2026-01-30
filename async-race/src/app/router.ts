@@ -4,7 +4,7 @@ import { dispatch } from '../state/store';
 
 import { PATHS } from '../constants/constants';
 import { ACTION_TYPE, VIEW } from '../types/enums';
-import type { AppState, View } from '../types/types';
+import type { AppState, View } from '../types/state';
 
 const getPathName = (): string => window.location.pathname;
 

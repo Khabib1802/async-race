@@ -1,5 +1,5 @@
 import { getContainer } from '../../components/Container/container';
-import type { AppState } from '../../types/types';
+import type { AppState } from '../../types/state';
 import { createElement, createElementOptions } from '../../utils/create-element';
 
 const getWinnersView = (state: AppState): HTMLDivElement => {
