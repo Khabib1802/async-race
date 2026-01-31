@@ -1,7 +1,7 @@
 @import "../../styles/variables.scss";
 
 .nav {
-  font-size: 1.25rem;
+  font-size: $fz-subtitle;
 
   &__list {
     display: flex;

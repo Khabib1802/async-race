@@ -4,21 +4,21 @@
   &__header,
   &__edit-panel,
   &__controls {
-    padding-block: 5px;
+    padding-block: $gap-small;
   }
 
   &__header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    font-size: 1rem;
+    font-size: $fz-main;
   }
 
   &__info {
     display: flex;
     align-items: center;
     gap: $gap;
-    font-size: 18px;
+    font-size: $fz-subtitle;
     font-weight: 600;
   }
 
@@ -30,7 +30,7 @@
   &__edit-panel {
     display: flex;
     flex-direction: column;
-    row-gap: 5px;
+    row-gap: $gap-small;
   }
 
   &__controls {
@@ -45,7 +45,7 @@
 
   &__race-container {
     position: relative;
-    margin-top: 20px;
+    margin-top: $gap;
     box-shadow: $box-shadow;
     background-color: $c-bg-track;
     background-image:

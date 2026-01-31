@@ -3,14 +3,13 @@
 .edit-car {
   display: flex;
   align-items: center;
-  gap: 15px;
-  color: #000;
+  gap: $gap;
+  color: $c-dark;
 
   &__input {
     min-width: 200px;
     padding: $input-padding;
     border-radius: $input-bd-radius;
-    font-size: 14px;
   }
 
   &__color-picker {

@@ -1,7 +1,7 @@
 @import "../../styles/variables.scss";
 
 .race-track {
-  padding: 10px;
+  padding: 8px;
   border-bottom: 2px dashed $c-light;
 
   &:first-child {
@@ -23,7 +23,7 @@
   &__drive-panel {
     display: flex;
     flex-direction: column;
-    gap: 5px;
+    gap: $gap-small;
   }
 
   &__race-area {
@@ -35,7 +35,7 @@
 
   &__name {
     margin: 0;
-    font-size: 1rem;
+    font-size: $fz-main;
     font-weight: 500;
     color: $c-light;
   }
